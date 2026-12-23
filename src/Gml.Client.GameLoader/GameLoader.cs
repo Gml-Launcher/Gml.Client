@@ -100,7 +100,7 @@ public class GameLoader : IGameLoader
         _process.BeginErrorReadLine();
         _gameLaunched.OnNext(_process);
 
-#if NET8_0
+#if NET8_0_OR_GREATER
         await _process.WaitForExitAsync(cancellationToken);
 #endif
         _process.WaitForExit();

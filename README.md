@@ -10,7 +10,7 @@ project.
 Before you begin, ensure that you have the following software installed on your machine:
 
 - [Git](https://git-scm.com/)
-- .NET SDK (version 8.0)
+- .NET SDK (version 10.0)
 - [JetBrains Rider](https://www.jetbrains.com/rider/)
 
 ## Cloning the Repository
@@ -40,12 +40,8 @@ Before you begin, ensure that you have the following software installed on your 
 
 ## Building the Project
 
-1. Ensure your project target framework is correctly set to .NET 8.0. You can verify and set the target framework in the
-   `.csproj` file(s) of your projects:
-
-    ```xml
-    <TargetFramework>net8.0</TargetFramework>
-    ```
+1. Install the .NET 10 SDK. Gml.Client and Gml.Client.GameLoader target .NET Standard 2.1, .NET 8 and .NET 10.
+   Gml.Client.Interfaces targets .NET Standard 2.1 and .NET 10. The tests run on .NET 10.
 
 2. Build the project by selecting `Build > Build Solution` from the main menu or by pressing `Ctrl+Shift+B`.
 
